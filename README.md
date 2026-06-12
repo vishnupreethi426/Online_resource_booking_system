@@ -2,21 +2,6 @@
 
 This project contains a frontend (`index.html`) and a Node.js backend with a C program (`backend/`) that calculates safe sequences using the Banker's Algorithm.
 
-## How to host on GitHub
-
-1. Go to [GitHub](https://github.com/) and create a new repository.
-2. Open your terminal or command prompt.
-3. Navigate to your project folder (`cd c:\Users\vishn\Downloads\os_project`).
-4. Run these commands to push your code:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit"
-   git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git
-   git push -u origin main
-   ```
-   *(Make sure to replace the GitHub URL with the one from your new repository)*
 
 ## How to host the Backend on Render
 
